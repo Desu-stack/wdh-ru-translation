@@ -1,5 +1,8 @@
 * text=auto
 
+# Payloads must be byte-exact: do not convert LF to CRLF on Windows checkout.
+patcher/payload/** -text
+
 *.bsdiff binary
 *.range binary
 *.exe binary
