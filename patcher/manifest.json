@@ -1,7 +1,7 @@
 {
   "format": 1,
   "patch_name": "With the Devilish Her — Russian Translation",
-  "patch_version": "1.1.0",
+  "patch_version": "1.1.2",
   "game": {
     "exe": "WithTheDevilishHer.exe",
     "exe_size": 654336,
@@ -14,11 +14,11 @@
       "original_size": 10439168,
       "original_sha256": "58063218fefdeb08e06f0df07a85ebacae6fdd49e29b4be7eba94e41389aa1c0",
       "patched_size": 10421760,
-      "patched_sha256": "ac5b248b5601a0b99a48930a4e09cc99e95a420c4bb80fdbd523f9fd38002073",
+      "patched_sha256": "dda411e2ab15a7f2c885ff962d8997b8105a14f7d9bc8ab752ca87318de32f5f",
       "method": "bsdiff",
       "payload": "payload/Assembly-CSharp.dll.bsdiff",
-      "payload_size": 320080,
-      "payload_sha256": "e8b31ad7b1ac5714c7794cc8b927ac39a40bb6bebf46b25d4316e137248bfa5f"
+      "payload_size": 328996,
+      "payload_sha256": "763ded2fe2c6f2ebf111d7c2f05f4d919dfceb28459de975986228e49c30c2cf"
     },
     {
       "path": "WithTheDevilishHer_Data/resources.assets",
@@ -36,13 +36,13 @@
       "original_size": 2073600,
       "original_sha256": "fbaf774ad10e6e196dffa95bab8a66e8fa93c384d03768ec4369ac6a3f2d8722",
       "patched_size": 2073600,
-      "patched_sha256": "f5b9b4bb32ba4034306a9bb9b7351674f77f01a1233b2c7d696d0267aee7895d",
+      "patched_sha256": "ffd3c65826deee40ebdcd2036a86a4830f0b495c46825cf84f6fff1cba5bbc76",
       "method": "range",
       "offset": 4659751520,
       "range_size": 2073600,
       "payload": "payload/resources.assets.resS.range",
       "payload_size": 2073600,
-      "payload_sha256": "f5b9b4bb32ba4034306a9bb9b7351674f77f01a1233b2c7d696d0267aee7895d"
+      "payload_sha256": "ffd3c65826deee40ebdcd2036a86a4830f0b495c46825cf84f6fff1cba5bbc76"
     },
     {
       "path": "WithTheDevilishHer_Data/level1",
@@ -82,6 +82,8 @@
     "WithTheDevilishHer_Data/StreamingAssets/DLC_FULL/dlc_cg — телефонные чаты остаются оригинальными."
   ],
   "notes": [
+    "1.1.2: исправлен выход из телефона по Cancel и работа кнопок Sell/Discard.",
+    "Поддерживается билд F95 v1.09: внутри игры он показывается как ver 1.07, потому что разработчик не обновил номер в PlayerSettings.",
     "Патч не содержит файлов игры. Нужна чистая копия поддерживаемой версии.",
     "Перед установкой создаётся резервная копия WDH_RU_Backup; удаление — этим же патчером.",
     "Патчер не использует сеть, реестр, службы и не требует прав администратора.",
