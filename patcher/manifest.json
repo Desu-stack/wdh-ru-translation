@@ -1,7 +1,7 @@
 {
   "format": 1,
   "patch_name": "With the Devilish Her — Russian Translation",
-  "patch_version": "1.1.2",
+  "patch_version": "1.1.3",
   "game": {
     "exe": "WithTheDevilishHer.exe",
     "exe_size": 654336,
@@ -14,11 +14,11 @@
       "original_size": 10439168,
       "original_sha256": "58063218fefdeb08e06f0df07a85ebacae6fdd49e29b4be7eba94e41389aa1c0",
       "patched_size": 10421760,
-      "patched_sha256": "dda411e2ab15a7f2c885ff962d8997b8105a14f7d9bc8ab752ca87318de32f5f",
+      "patched_sha256": "50ef774135b2315ec4469fb9213a92fcb81ab51182cbfeffe318a7f094d5adae",
       "method": "bsdiff",
       "payload": "payload/Assembly-CSharp.dll.bsdiff",
-      "payload_size": 328996,
-      "payload_sha256": "763ded2fe2c6f2ebf111d7c2f05f4d919dfceb28459de975986228e49c30c2cf"
+      "payload_size": 328312,
+      "payload_sha256": "d5dd1bc46b7ba91e4b67a2dfb4b22e38798c0145e414fa70aebc8f94bd34dbf9"
     },
     {
       "path": "WithTheDevilishHer_Data/resources.assets",
@@ -82,6 +82,7 @@
     "WithTheDevilishHer_Data/StreamingAssets/DLC_FULL/dlc_cg — телефонные чаты остаются оригинальными."
   ],
   "notes": [
+    "1.1.3: исправлены действия «Поцелуй», «Обнять» и «Тронуть» — возвращены служебные имена Kiss/Touch/Hug.",
     "1.1.2: исправлен выход из телефона по Cancel и работа кнопок Sell/Discard.",
     "Поддерживается билд F95 v1.09: внутри игры он показывается как ver 1.07, потому что разработчик не обновил номер в PlayerSettings.",
     "Патч не содержит файлов игры. Нужна чистая копия поддерживаемой версии.",
