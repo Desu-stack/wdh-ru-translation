@@ -1,7 +1,7 @@
 {
   "format": 1,
   "patch_name": "With the Devilish Her — Russian Translation",
-  "patch_version": "1.1.7",
+  "patch_version": "1.1.8",
   "game": {
     "exe": "WithTheDevilishHer.exe",
     "exe_size": 654336,
@@ -59,12 +59,12 @@
       "path": "WithTheDevilishHer_Data/StreamingAssets/DLC_FULL/dlc_scenario",
       "original_size": 155247,
       "original_sha256": "54674eabda5a8e10083f00b2a8865d5eec07603bc60a56d7f1267632d5b24bb4",
-      "patched_size": 1125355,
-      "patched_sha256": "c44fca7e50c84a75cbe9434969f0e78371b93d64a8965f7353736a321f44fbb4",
+      "patched_size": 1142619,
+      "patched_sha256": "eba720d3a4332e7152196f4894683895f4cfe66b1f477b1aca3fbcc69d926db6",
       "method": "bsdiff",
       "payload": "payload/dlc_scenario.bsdiff",
-      "payload_size": 160730,
-      "payload_sha256": "ca66a026db0b53c858a2dbde4fd648030ce7c2cbfee18db94eb8cfc019d4757d"
+      "payload_size": 157866,
+      "payload_sha256": "65829834af331e31bdec821f36e22b45f6556676ad5ef91d7a9ac0b158bcacef"
     },
     {
       "path": "WithTheDevilishHer_Data/StreamingAssets/DLC_FULL/dlc_text_patch.json",
@@ -82,6 +82,7 @@
     "WithTheDevilishHer_Data/StreamingAssets/DLC_FULL/dlc_cg — телефонные чаты остаются оригинальными."
   ],
   "notes": [
+    "1.1.8: исправлены непереведённые строки DLC.",
     "1.1.7: исправлена кнопка «Туалет» — methodName снова Toilet; это могло блокировать меню действий после первого секса.",
     "1.1.6: исправлена строка «Все капельку...♡» → «Всего капельку...♡».",
     "1.1.5: добавлены 750 реплик из словаря с приоритетом русского варианта и 155 реплик вычитки (105 уникальных).",
